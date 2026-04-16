@@ -73,7 +73,7 @@ Note : Cette application utilise WinForms, une technologie nativement liée à l
 
   - Exécution : L'exécution de l'interface graphique n'est pas supportée nativement sur Linux/macOS sans utiliser des couches de compatibilité tierces (comme Mono ou Wine). Il est recommandé de la tester sur Windows.
 
-Structure du projet
+## Structure du projet
 
   - Form1.cs : Logique principale, gestion du design et appels API.
 
